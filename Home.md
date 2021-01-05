@@ -43,5 +43,5 @@ api快捷查找表
 -|-|-|-|-
 查找一个所有教师信息|get||所有teacher信息|自动分页、按id升序排列
 
-## /teacher/find
+## /teacher/findByName
 
