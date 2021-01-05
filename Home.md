@@ -1,6 +1,6 @@
 api快捷查找表
 # admin
-## /admin/findByAdminid/{adminid}
+## /admin/findByAdminid/{id}
   用途|请求方式|必填|返回|备注
  -|-|-|-|-
  查找一个管理员信息|get|id|一个admin信息|
