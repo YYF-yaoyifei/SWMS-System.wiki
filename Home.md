@@ -1,6 +1,6 @@
 api快捷查找表
 # login
-##/User/login
+## /User/login
 用途|请求方式|必填|返回|备注
  -|-|-|-|-
  登录|get|UserLogin|true/false|接受数据为id、password、Tyoe
