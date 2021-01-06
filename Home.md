@@ -3,7 +3,7 @@ api快捷查找表
 ## /User/login
 用途|请求方式|必填|返回|备注
  -|-|-|-|-
- 登录|get|UserLogin|true/false|接受数据为id、password、Tyoe
+ 登录|get|UserLogin|ok/failed|接受数据为id、password、Tyoe
 # admin
 ## /admin/findByAdminid/{id}
   用途|请求方式|必填|返回|备注
